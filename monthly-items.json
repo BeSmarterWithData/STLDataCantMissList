@@ -1,5 +1,25 @@
 [
   {
+    "month": "October 2026",
+    "items": [
+      {
+        "title": "Live Power BI Visuals in Outlook on the Web (Preview)",
+        "description": "Send a live visual instead of another screenshot that goes stale. In the Power BI service, choose Share > Link to this visual, select whether to include the current filters and slicers, and paste the link into an email in Outlook on the web. Recipients can interact with the visual, explore tooltips, and see current data without leaving their email. The same link can render in a Loop page. This preview works in Outlook on the web, not the Outlook desktop app.",
+        "url": "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-september-2026-feature-summary/5325831"
+      },
+      {
+        "title": "GatewayLens: Manage Gateway Connections Without All the Clicking",
+        "description": "A free, MIT-licensed community console for Power BI and Fabric gateways. Filter connections by service account and rotate credentials in bulk, hand a departing colleague's access to their successor, identify unused connections, and monitor gateway health from one screen. Its offline demo uses fictional data, so you can explore without signing into a tenant. This is an early-stage Windows tool: test carefully before bulk changes. Credential updates currently target on-premises gateway connections, and some features rely on unofficial portal APIs.",
+        "url": "https://github.com/lukas-novacek/GatewayLens"
+      },
+      {
+        "title": "Fabric Apps Are Coming to Power BI (Announced)",
+        "description": "FabCon previewed a new way to go beyond reports: start with a trusted semantic model in Power BI Desktop, describe an app in natural language, then generate, preview, edit, and publish it to Fabric. These apps can accept inputs, write back data, and preserve shared state - think planning tools, approvals, or operational workflows alongside analytics. Microsoft also announced future preview access for Power BI Pro and Premium Per User customers. The Desktop experience and expanded licensing are forthcoming, not confirmed available; current Fabric Apps documentation still requires Fabric capacity.",
+        "url": "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi%E2%80%99s-next-chapter-the-evolution-of-business-intelligence/5369131#community-5369131-toc-hId--2098350354"
+      }
+    ]
+  },
+  {
     "month": "September 2026",
     "items": [
       {
