@@ -1,5 +1,30 @@
 [
   {
+    "month": "November 2026",
+    "items": [
+      {
+        "title": "Fabric Apps and Rayfin Are GA; Power BI Desktop for Apps Is in Preview",
+        "description": "Fabric Apps can embed Fabric IQ chat over Power BI models (preview), with data agents to follow. App authoring comes to Power BI Desktop in November, and Microsoft hosts Fabricator, a GitHub Copilot workbench for building and previewing Rayfin apps.",
+        "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/bringing-trusted-fabric-iq-context-to-wherever-people-and-agents-work/5423049"
+      },
+      {
+        "title": "Save Visual Formatting as Reusable Style Presets (Generally Available)",
+        "description": "Stop duplicating a matrix just to keep its formatting. Style one visual, then use Style presets in the Format pane to save its look under a name. Apply the preset to other visuals of the same type, set it as the default, or share it across reports through a report theme. For example, save a compact matrix style for detail pages and a roomier one for executive summaries.",
+        "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-visual-style-presets"
+      },
+      {
+        "title": "Power BI Cards Get Trend Charts; Tables and Matrices Get Filter Buttons (Preview)",
+        "description": "Show this month's revenue and its 12-month trend in the same card. Add a date field to the card's Trend axis instead of lining up a separate chart and KPI card. You can also add a Filter action button to a table or matrix so readers can adjust filters for that visual without opening the Filters pane. Page and report filters still live in the pane.",
+        "url": "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-november-2026-feature-summary/5414287"
+      },
+      {
+        "title": "Impact IQ Now Maps Fabric App Dependencies",
+        "description": "A full web app can query several Power BI semantic models, making it harder to tell what a model change might break. Impact IQ now traces Fabric App queries back to the tables, columns, and measures they use, broken out model by model.",
+        "url": "https://github.com/BeSmarterWithData/ImpactIQ"
+      }
+    ]
+  },
+  {
     "month": "October 2026",
     "items": [
       {
