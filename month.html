@@ -272,7 +272,7 @@
             border-bottom: 3px solid var(--pbi-yellow);
         }
 
-        .topic-body { flex: 1; }
+        .topic-body { flex: 1; min-width: 0; }
 
         .topic-title {
             color: var(--fabric-dark);
@@ -287,6 +287,14 @@
             line-height: 1.65;
             margin-bottom: 14px;
             font-size: 0.92em;
+        }
+
+        .topic-image {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 14px;
+            border-radius: 8px;
         }
 
         .topic-link {
@@ -391,7 +399,7 @@
         function escapeHtml(text) {
             const div = document.createElement('div');
             div.textContent = text;
-            return div.innerHTML;
+            return div.innerHTML.replace(/"/g, '&quot;');
         }
 
         // Get month from URL parameter
@@ -451,6 +459,7 @@
                         <div class="topic-body">
                             <h2 class="topic-title">${escapeHtml(item.title)}</h2>
                             <p class="topic-description">${escapeHtml(item.description)}</p>
+                            ${item.image ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.imageAlt || item.title)}" class="topic-image" loading="lazy">` : ''}
                             <a href="${escapeHtml(item.url)}" 
                                class="topic-link" 
                                target="_blank" 

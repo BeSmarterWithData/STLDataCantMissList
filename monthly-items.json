@@ -1,5 +1,17 @@
 [
   {
+    "month": "December 2026",
+    "items": [
+      {
+        "title": "Finally: Turn Off 'Only 20 items can be opened'",
+        "description": "Tired of opening a new browser tab only to have Fabric bring every open item along with it? You can now turn that behavior off. Go to Settings > General > Tabs and workspaces and select Start fresh. New browser tabs can keep separate sets of items and workspaces instead of inheriting your crowded session. The setting applies the next time you open Fabric in a new browser tab while it is already open elsewhere; it does not clear existing tabs or remove the 20-item limit per browser tab.",
+        "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/fabric-home#multitasking-across-browser-tabs",
+        "image": "fabric-20-item-limit.png",
+        "imageAlt": "Fabric error dialog: Only 20 items can be opened at one time. In the header, close an item and then try again."
+      }
+    ]
+  },
+  {
     "month": "November 2026",
     "items": [
       {

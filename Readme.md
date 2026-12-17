@@ -20,6 +20,8 @@ View here, deployed through Github Pages: https://besmarterwithdata.github.io/ST
 
 Adding new monthly editions is now as simple as adding a new entry to the `monthly-items.json` file - no need to create new HTML files!
 
+Items can optionally include `image` (a path relative to `month.html`) and `imageAlt` (accessible alternative text). Save the image in the repository; it appears below the item's description and scales to fit smaller screens. If `imageAlt` is omitted, the item's title is used. Items without `image` remain text-only.
+
 ## How It Works
 
 The website now uses a JSON-based system to manage monthly content efficiently:
